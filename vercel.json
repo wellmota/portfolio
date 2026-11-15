@@ -13,12 +13,12 @@
     },
     {
       "source": "/golfhaus/",
-      "destination": "https://golf.sporthaus.com.br/",
+      "destination": "https://golf.sportleik.com/",
       "permanent": true
     },
     {
       "source": "/golfhaus/:path*",
-      "destination": "https://golf.sporthaus.com.br/",
+      "destination": "https://golf.sportleik.com/",
       "permanent": true
     }
   ],
