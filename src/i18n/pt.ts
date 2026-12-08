@@ -165,7 +165,7 @@ const pt: SiteData = {
       meta: 'Automotivo',
       categories: ['Web', '3D', 'Astro'],
       description:
-        'O site de uma concessionária Mitsubishi refeito do zero, com o carro em 3D na home e os leads caindo direto no CRM.',
+        'O site de uma concessionária Mitsubishi refeito do zero: rápido no celular, fácil de comparar e com cada lead direto no CRM da loja.',
       image: '/cases/nara-mitsubishi/card-pt.webp',
       accent: '#F0222E',
       highlight: '84 páginas em 4 dias',

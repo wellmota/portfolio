@@ -165,7 +165,7 @@ const en: SiteData = {
       meta: 'Automotive',
       categories: ['Web', '3D', 'Astro'],
       description:
-        'A Mitsubishi dealership’s website rebuilt from scratch, with the car in 3D on the home page and leads going straight into the CRM.',
+        'A Mitsubishi dealership’s website rebuilt from scratch: fast on mobile, easy to compare, with every lead going straight into the dealership’s CRM.',
       image: '/cases/nara-mitsubishi/card-en.webp',
       accent: '#F0222E',
       highlight: '84 pages in 4 days',
