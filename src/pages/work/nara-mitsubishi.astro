@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CaseStudyPage from '../../components/CaseStudyPage.astro';
+import naraMitsubishi from '../../data/cases/nara-mitsubishi';
+
+const lang = 'en' as const;
+const content = naraMitsubishi[lang];
+---
+
+<Layout
+  lang={lang}
+  title={content.seo.title}
+  description={content.seo.description}
+  ogImage={content.cover.src}
+  ogImageAlt={content.cover.alt}
+  ogImageWidth={1600}
+  ogImageHeight={1000}
+>
+  <CaseStudyPage lang={lang} content={content} altHref="/pt/work/nara-mitsubishi/" altLabel="PT" />
+</Layout>
